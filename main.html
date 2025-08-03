@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Netflix Look-Alike</title>
+  <link rel="stylesheet" href="index.css">
+  <style>
+    .modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.9);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .modal.hidden {
+      display: none;
+    }
+
+    .modal-content {
+      position: relative;
+      width: 80%;
+      max-width: 800px;
+    }
+
+    .modal-content iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: -30px;
+      right: 0;
+      font-size: 30px;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MYFLIX</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">TV Shows</a></li>
+      <li><a href="#">Movies</a></li>
+      <li><a href="#">New & Popular</a></li>
+      <li><a href="#">My List</a></li>
+    </ul>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Hey Jayanth,</h1>
+      <p>Discover what's trending now</p>
+      <div class="buttons">
+        <button class="play-btn">▶ Play</button>
+        <button class="list-btn">+ My List</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="rows">
+    <!-- Trending Now -->
+    <section class="row">
+      <h2>Trending Now</h2>
+      <div class="row-posters">
+        <div class="poster" data-video="https://www.youtube.com/embed/Z1QuBXVrUHU?si=85elICPCuq4F1F_i">
+          <img src="https://bollyb.in/wp-content/uploads/2024/12/MV5BNTU0ZjYxOWItOWViMC00YWVlLWJlMGUtZjc1YWU0NTlhY2ZhXkEyXkFqcGc@._V1_.jpg" alt="SALAAR">
+          <div class="overlay">SALAAR</div>
+        </div>
+        <div class="poster"><img src="https://m.media-amazon.com/images/I/61OmlO9stnL.jpg" alt="ANIMAL"><div class="overlay">ANIMAL</div></div>
+        <div class="poster"><img src="https://lh6.googleusercontent.com/-d33R3x8JKto/TYmeNmvS-3I/AAAAAAAAFfo/oDBkVtC5rXU/s1600/Jr.+NTR%252C+Ileana+Shakti+movie+unseen+wallpapers%252C+posters%252C+pics+%25284%2529.jpg" alt="SHAKTI"><div class="overlay">SHAKTI</div></div>
+        <div class="poster"><img src="https://www.filmibeat.com/ph-big/2016/05/brahmotsavam-movie-poster_146363524310.jpg" alt="BHRAMOTSAVAM"><div class="overlay">BHRAMOTSAVAM</div></div>
+        <div class="poster"><img src="https://data1.ibtimes.co.in/photo/en/full/78149/actor-pawan-kalyan-looks-cool-smart-it-professional-agnathavasi-first-look-poster.jpg?w=857" alt="AGYATHAVASI"><div class="overlay">AGYATHAVASI</div></div>
+      </div>
+    </section>
+
+    <!-- New Web Series -->
+    <section class="row">
+      <h2>New Web Series</h2>
+      <div class="row-posters">
+        <div class="poster"><img src="https://i.pinimg.com/originals/8e/d7/80/8ed7808030beba8cab7b48aac72a84a1.jpg" alt="Stranger Things"><div class="overlay">Stranger Things</div></div>
+        <div class="poster"><img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2023/03/the-night-agent-poster.jpg" alt="The Night Agent"><div class="overlay">The Night Agent</div></div>
+        <div class="poster"><img src="https://supicket.com/wp-content/uploads/2020/10/the-queens-gambit-poster-scaled.jpg" alt="Queen's Gambit"><div class="overlay">Queen's Gambit</div></div>
+        <div class="poster"><img src="https://br.web.img2.acsta.net/pictures/19/06/11/21/33/0075880.jpg" alt="Dark"><div class="overlay">Dark</div></div>
+        <div class="poster"><img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2022/09/Wednesday-Official-Poster.jpg" alt="Wednesday"><div class="overlay">Wednesday</div></div>
+      </div>
+    </section>
+
+    <!-- Top Movies in India -->
+    <section class="row">
+      <h2>Top Movies in India Today</h2>
+      <div class="row-posters">
+        <div class="poster"><img src="https://www.newdvdreleasedates.com/images/posters/large/rrr-2022-09.jpg" alt="RRR"><div class="overlay">RRR</div></div>
+        <div class="poster"><img src="https://wallpaperaccess.com/full/5153362.jpg" alt="Pushpa"><div class="overlay">Pushpa</div></div>
+        <div class="poster"><img src="https://filmfare.wwmindia.com/content/2022/dec/pathaan21669878743.jpg" alt="Pathaan"><div class="overlay">Pathaan</div></div>
+        <div class="poster"><img src="https://assets.gadgets360cdn.com/pricee/assets/product/202206/Jawan-poster_1655912386.jpg" alt="Jawan"><div class="overlay">Jawan</div></div>
+        <div class="poster"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/0d165a27650521.55cdeb70974d4.jpg" alt="Baahubali"><div class="overlay">Baahubali</div></div>
+      </div>
+    </section>
+
+    <!-- Top TV Shows Worldwide -->
+    <section class="row">
+      <h2>Top TV Shows Worldwide</h2>
+      <div class="row-posters">
+        <div class="poster"><img src="https://m.media-amazon.com/images/M/MV5BYmQ4YWMxYjUtNjZmYi00MDQ1LWFjMjMtNjA5ZDdiYjdiODU5XkEyXkFqcGdeQXVyMTMzNDExODE5._V1_FMjpg_UX1000_.jpg" alt="Breaking Bad"><div class="overlay">Breaking Bad</div></div>
+        <div class="poster"><img src="https://fr.web.img3.acsta.net/c_310_420/pictures/23/01/03/14/13/0717778.jpg" alt="Game of Thrones"><div class="overlay">Game of Thrones</div></div>
+        <div class="poster"><img src="https://cdna.artstation.com/p/assets/images/images/046/103/336/large/illusion-design-money-heist-poster-min.jpg?1644314844" alt="Money Heist"><div class="overlay">Money Heist</div></div>
+        <div class="poster"><img src="https://cdnb.artstation.com/p/assets/images/images/041/802/385/large/mizuri-squidgamemoneyheist.jpg?1632746797" alt="Squid Game"><div class="overlay">Squid Game</div></div>
+        <div class="poster"><img src="https://i.pinimg.com/originals/8f/8c/d8/8f8cd8b5b9d0a9842a6fb376a23f0466.jpg" alt="Vikings"><div class="overlay">Vikings</div></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Video Modal -->
+  <div id="video-modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <iframe id="video-frame" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('video-modal');
+    const videoFrame = document.getElementById('video-frame');
+    const closeBtn = document.querySelector('.close-btn');
+
+    document.querySelectorAll('.poster').forEach(poster => {
+      poster.addEventListener('click', () => {
+        const videoUrl = poster.getAttribute('data-video');
+        if (videoUrl) {
+          videoFrame.src = videoUrl + "&autoplay=1";
+          modal.classList.remove('hidden');
+        }
+      });
+    });
+
+    closeBtn.addEventListener('click', () => {
+      modal.classList.add('hidden');
+      videoFrame.src = "";
+    });
+  </script>
+  <script src="style.js"></script>
+</body>
+</html>
+

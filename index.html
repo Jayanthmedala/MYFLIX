@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Select Profile</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Arial', sans-serif;
+      background: url('https://hoang0211.github.io/netflix-clone/static/media/home-bg.e85ef9d3e583db75072a.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .fade-out {
+      animation: fadeOut 0.5s ease forwards;
+    }
+
+    @keyframes fadeOut {
+      to {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+    }
+
+    .profile-container {
+      text-align: center;
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+    }
+
+    .profile-container h1 {
+      font-size: 2.8rem;
+      margin-bottom: 30px;
+    }
+
+    .profiles {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .profile {
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      text-align: center;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      object-fit: cover;
+      transition: border 0.3s ease;
+    }
+
+    .profile:hover {
+      transform: scale(1.08);
+    }
+
+    .profile:hover img {
+      border-color: #fefdfd;
+    }
+
+    .profile p {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    .manage-btn {
+      margin-top: 30px;
+      font-size: 0.95rem;
+      color: #aaa;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .manage-btn:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="profile-container" id="profileContainer">
+    <h1>Who's watching?</h1>
+    <div class="profiles">
+      <div class="profile" onclick="selectProfile()">
+        <img src="https://laughingsquid.com/wp-content/uploads/walt.jpg" alt="Jayanth" />
+        <p>Jayanth</p>
+      </div>
+      <div class="profile" onclick="selectProfile()">
+        <img src="https://wallpapers.com/images/hd/netflix-profile-pictures-1000-x-1000-88wkdmjrorckekha.jpg" alt="Guest" />
+        <p>Guest</p>
+      </div>
+    </div>
+    <div class="manage-btn">Manage Profiles</div>
+  </div>
+
+  <script>
+    function selectProfile() {
+      const container = document.getElementById('profileContainer');
+      container.classList.add('fade-out');
+      setTimeout(() => {
+        window.location.href = "main.html"; // Change this to your main page
+      }, 500); // match the animation duration
+    }
+  </script>
+</body>
+</html>
